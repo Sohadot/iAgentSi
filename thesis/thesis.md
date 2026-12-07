@@ -1,6 +1,6 @@
 # The Agentic Mediation Thesis
 
-Conceptual publication · Version 1.0 · 24 November 2026
+Conceptual publication · Version 1.1 · 7 December 2026
 
 Canonical HTML: https://iagentsi.com/thesis/
 
@@ -10,9 +10,9 @@ iAgentSi is a conceptual identity for examining agency as a mediation layer betw
 
 ## 1. The name as a proposition
 
-The primary reading is i → Agent → Si. The lowercase i can stand for intelligence or the individual whose intentions are represented; Agent denotes a system acting toward an objective; Si denotes the hypothetical horizon of superintelligence. The sequence expresses a relationship, not an established law of technological development.
+The canonical reading is i ↔ Agent ↔ Si. The opening i denotes intelligence; Agent denotes the mediation layer; Si stands exclusively for Superintelligence, a hypothetical horizon beyond human cognitive capabilities. The opening and closing lowercase i share a visual form and conceptual referent. S marks a change in scale, not a change in the underlying meaning of intelligence. The sequence expresses a relationship, not an established law of technological development.
 
-A secondary reading sees Agents between two instances of i. It suggests that mediation may be distributed across multiple agents. A third, interpretive reading connects condition and consent: French si introduces a condition and can affirm a negative question; Spanish si means if and sí means yes. These linguistic associations invite questions about authority rather than establishing an etymological claim.
+The complementary visual reading, i–Agents–i, suggests that mediation may be distributed across multiple agents without redefining Si. The stable Agent layer enables a bidirectional exchange: intentions, context and constraints travel outward; results, evidence and accountability return. Intelligence meets superintelligence. Agency makes the exchange possible.
 
 ## 2. From response to consequence
 
@@ -40,6 +40,8 @@ iAgentSi does not claim ownership of the underlying scientific ideas, exclusive 
 
 ## 6. Citation and version discipline
 
-Suggested citation: Sohadot. *iAgentSi: The Agentic Mediation Thesis*. Version 1.0, 24 November 2026. https://iagentsi.com/thesis/.
+Version 1.1 clarifies the exclusive meaning of Si, the paired i forms and bidirectional mediation; it removes alternative linguistic readings introduced in version 1.0.
+
+Suggested citation: Sohadot. *iAgentSi: The Agentic Mediation Thesis*. Version 1.1, 7 December 2026. https://iagentsi.com/thesis/.
 
 Future substantive revisions should carry a new version and identify changes to the thesis. The landing page is a concise presentation; this document states its conceptual limits.
